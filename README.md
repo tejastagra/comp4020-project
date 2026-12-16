@@ -1,4 +1,4 @@
-# Rubble: my final project for my undergrad degree at The Australian National University
+# Rubble: A Connect 4 Adaptation
 
 I’ve made a few small edits since submitting the project and removed some personal details for privacy.
 
