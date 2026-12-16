@@ -1,6 +1,6 @@
-# Rubble: A Connect 4 Adaptation
+# Rubble, my final project for COMP4020 at the Australian National University
 
-Rubble was my final submission for COMP4020: Agentic Coding Studio at The Australian National University in Canberra. I joined about 100 other students in the inaugural cohort of this one-of-a-kind course, where we learned to build harnesses for AI coding agents.
+I built Rubble just before finishing my undergraduate degree.
 
 I’ve made a few small edits since submitting the project and removed some personal details for privacy.
 
