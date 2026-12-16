@@ -637,6 +637,6 @@ const matchmaker = createMatchmaker({
   },
 });
 
-server.listen(PORT, "0.0.0.0", () => {
+server.listen(PORT, DEV ? "127.0.0.1" : "0.0.0.0", () => {
   logEvent("server_start", { port: PORT });
 });
