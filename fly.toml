@@ -1,7 +1,5 @@
-# Deploy one Machine with a persistent SQLite volume.
-# flyctl deploy --ha=false -a "$FLY_APP_NAME"
-
-primary_region = "syd"
+app = "rubble-tejastagra"
+primary_region = "sin"
 
 [build]
 dockerfile = "Dockerfile"
