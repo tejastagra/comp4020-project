@@ -1,6 +1,4 @@
-# Rubble: A Connect 4 Adaptation
-
-I built Rubble as my final project for COMP4020 at the Australian National University, just before finishing my undergraduate degree.
+# Rubble: my final project for my undergrad degree at The Australian National University
 
 I’ve made a few small edits since submitting the project and removed some personal details for privacy.
 
