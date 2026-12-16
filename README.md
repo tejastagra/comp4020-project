@@ -1,8 +1,10 @@
 # Rubble: A Connect 4 Adaptation
 
+Rubble is my take on the classic game Connect 4. I built it for COMP4020: Agentic Coding Studio at the Australian National University in Canberra. I was part of the course’s inaugural cohort, where we learned to build harnesses for AI coding agents. Rubble was the final project of my undergraduate degree.
+
 I’ve made a few small edits since submitting the project and removed some personal details for privacy.
 
-Rubble is an adaptation of Connect 4 that you can play in any browser. Both players pick a column at the same time and in secret, then both discs drop together, so every move is your best guess at what the other person will do.
+You can play Rubble in any browser. Both players secretly choose a column at the same time, then both discs drop together. Each move is your best guess at what the other player will do.
 
 ## How to play
 
