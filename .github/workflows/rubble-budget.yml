@@ -1,0 +1,35 @@
+name: Rubble budget guard
+on:
+  schedule:
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: rubble-budget
+  cancel-in-progress: false
+jobs:
+  guard:
+    if: github.repository == 'tejastagra/comp4020-project' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment:
+      name: rubble-budget
+      deployment: false
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts
+      - name: Install verified Fly CLI
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 -o fly.tgz https://github.com/superfly/flyctl/releases/download/v0.5.34/flyctl_0.5.34_Linux_x86_64.tar.gz
+          echo '31e447861bd68f2278c778eacecac8bd69490cc8f09a3c490e2312ad67909942  fly.tgz' | sha256sum -c -
+          tar -xzf fly.tgz flyctl
+      - name: Check monthly usage and enforce shutdown
+        env:
+          FLY_USAGE_READ: ${{ secrets.FLY_USAGE_READ }}
+          FLY_RUBBLE_CONTROL: ${{ secrets.FLY_RUBBLE_CONTROL }}
+        run: python3 scripts/rubble_budget.py
