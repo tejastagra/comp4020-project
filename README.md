@@ -1,6 +1,6 @@
 # Rubble: A Connect 4 Adaptation
 
-Rubble was my final submission for COMP4020: Agentic Coding Studio, a new course at the Australian National University. We were assessed on whether our apps could tell users apart, sync changes across browsers within a second and keep data across sessions, restarts and redeployments.
+Rubble was my final submission for COMP4020: Agentic Coding Studio at The Australian National University in Canberra. I joined about 100 other students in the inaugural cohort of this one-of-a-kind course, where we learned to build harnesses for AI coding agents.
 
 I’ve made a few small edits since submitting the project and removed some personal details for privacy.
 
